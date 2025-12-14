@@ -30,7 +30,7 @@ Probobly an eternal wip but making it open just cause. So for any other readers 
 
 ### Desired Aesthetic Notes
 Retroish? idk i'm going to do some self-serving nostalgia. Vaguely
-fruteger-aero, capri-sun? See the :sparkes: *Pinterest Board* :sparkles*
+fruteger-aero, capri-sun? See the :sparkes: *Pinterest Board* :sparkles:
 
 ### Themes
 Default \\
